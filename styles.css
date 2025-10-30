@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/*
+    styles.css - comentários explicativos:
+    As regras abaixo estilizam a estrutura principal do quiz: container central,
+    opções de resposta, prefixos (A/B/C...), timer, feedback e tela de resultados.
+*/
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.choice-container {
+    display: flex;
+    margin-bottom: 10px;
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.choice-container:hover {
+    border-color: #4CAF50;
+    background-color: #f8f9fa;
+}
+
+.choice-prefix {
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+}
+
+.choice-text {
+    padding: 15px;
+    width: 100%;
+}
+
+/* Status e timer: exibidos no topo do quiz */
+#status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: bold;
+}
+
+#status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: bold;
+}
+
+#timer {
+    text-align: center;
+    font-size: 18px;
+    background: #f1f7ee;
+    color: #2e7d32;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.choice-container.correct {
+    background-color: #dff0d8;
+    border-color: #3c763d;
+}
+
+.choice-container.incorrect {
+    background-color: #f2dede;
+    border-color: #a94442;
+}
+
+#feedback {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Quando o quiz está mostrando feedback, evitamos que o usuário clique novamente nas opções
+   aplicando a classe .choices-disabled ao container de opções. */
+.choices-disabled {
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+.choices-disabled {
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+#details {
+    margin-top: 16px;
+    text-align: left;
+}
+
+.result-item {
+    border-top: 1px solid #eee;
+    padding: 8px 0;
+}
+
+.result-item .q-title {
+    font-weight: bold;
+}
+
+.result-item .wrong-answer {
+    color: #a94442;
+}
+
+.result-item .right-answer {
+    color: #3c763d;
+}
+
+.selected {
+    background-color: #e7f5e7;
+    border-color: #4CAF50;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.hide {
+    display: none;
+}
+
+#results {
+    text-align: center;
+}
+
+#score {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4CAF50;
+}
